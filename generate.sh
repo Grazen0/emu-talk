@@ -19,9 +19,11 @@ for file in "$SRC_DIR"/*; do
         --no-line-number \
         --no-round-corner \
         --shadow-blur-radius 0 \
-        --pad-horiz 4 \
-        --pad-vert 4 \
+        --pad-horiz 6 \
+        --pad-vert 6 \
         --theme ~/themes/vague.tmTheme \
         -f "JetBrainsMono Nerd Font=96" \
         "$file"
 done
+
+python py/graphics.py
